@@ -1,0 +1,13 @@
+FROM node:20-alpine AS base
+WORKDIR /app
+
+COPY package.json package-lock.json* ./
+# Use `npm install` when no lockfile is present to allow clean install
+RUN npm ci --omit=dev
+
+COPY . .
+
+USER node
+EXPOSE 3000
+ENV NODE_ENV=production
+CMD ["npm", "start"]

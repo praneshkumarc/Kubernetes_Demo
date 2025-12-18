@@ -1,0 +1,25 @@
+{
+    "name": "kubernetes_demo",
+    "version": "1.0.0",
+    "description": "A demo project for Kubernetes deployment",
+    "main": "index.js",
+    "scripts": {
+        "start": "node index.js",
+        "dev": "node --watch index.js"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/praneshkumarc/kubernetes_demo.git"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "type": "module",
+    "bugs": {
+        "url": "https://github.com/praneshkumarc/kubernetes_demo.git/issues"
+    },
+    "homepage": "https://github.com/praneshkumarc/kubernetes_demo.git/#readme",
+    "dependencies": {
+        "express": "^5.1.0"
+    }
+}
